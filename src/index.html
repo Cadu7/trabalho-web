@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlos Eduardo Mattos - Portfólio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">CM.</div>
+        <!-- Menu de navegação dinâmico - interligando todas as seções (Requisito: Menu visível em todas elas) -->
+        <nav>
+            <ul class="nav-links">
+                <!-- Anchor Navigation: Os links usam '#' para rolar até as seções na mesma página -->
+                <li><a href="#sobre" class="nav-link active">Sobre mim</a></li>
+                <li><a href="#formacao" class="nav-link">Formação</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-btn" aria-label="Alternar Tema">
+            <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="feather feather-moon">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="feather feather-sun" style="display: none;">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Menu" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <!-- SEÇÃO 1: SOBRE MIM (Requisito Obrigatório) -->
+        <!-- Contém informações pessoais, apresentação profissional e um resumo sobre mim. -->
+        <section id="sobre" class="section hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="greeting">Olá, eu sou</span>
+                    <h1 class="title">Carlos Eduardo Mattos</h1>
+                    <h2 class="subtitle">Desenvolvedor de Software</h2>
+                    <p class="description">
+                        Sou estudante de Engenharia de Software na Uninter, focado em alavancar minha carreira em
+                        desenvolvimento back-end.
+                        Trabalho como desenvolvedor back-end, criando soluções para grandes empresas utilizando
+                        principalmente arquitetura de microsserviços e mensageria.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#portfolio" class="btn primary">Ver Portfólio</a>
+                        <a href="#contato" class="btn secondary">Entrar em contato</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://avatars.githubusercontent.com/u/82172976?v=4" alt="Carlos Eduardo Mattos" />
+                    <div class="image-backdrop"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: FORMAÇÃO (Requisito Obrigatório) -->
+        <!-- Contém informações sobre cursos (formação educacional mais recente) e habilidades. -->
+        <section id="formacao" class="section">
+            <h2 class="section-title">Formação e Habilidades</h2>
+
+            <div class="formacao-grid">
+                <div class="education-card card">
+                    <h3>Educação</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h4>Engenharia de Software</h4>
+                            <p class="institution">Uninter</p>
+                            <span class="date">Em andamento</span>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Residência em Software</h4>
+                            <p class="institution">Serratec</p>
+                            <span class="date">Concluído</span>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Bootcamps e Especializações</h4>
+                            <p class="institution">Rocketseat, Alura, Udemy</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-card card">
+                    <h3>Experiência Profissional</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h4>Analista TI Senior</h4>
+                            <p class="institution">Carrefour Brasil</p>
+                            <span class="date">Dez 2025 - Presente</span>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Integration Developer III</h4>
+                            <p class="institution">Best2Bee Technology</p>
+                            <span class="date">Set 2024 - Nov 2025</span>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Integration Developer II</h4>
+                            <p class="institution">Best2Bee Technology</p>
+                            <span class="date">Abr 2023 - Ago 2024</span>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Integration Developer I</h4>
+                            <p class="institution">Best2Bee Technology</p>
+                            <span class="date">Ago 2021 - Abr 2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-card card">
+                    <h3>Habilidades Técnicas</h3>
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h4>Linguagens</h4>
+                            <div class="tags">
+                                <span>Java</span> <span>TypeScript</span> <span>JavaScript</span> <span>Rust</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Frameworks</h4>
+                            <div class="tags">
+                                <span>Spring Boot</span> <span>Quarkus</span> <span>Node.js</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Banco de Dados</h4>
+                            <div class="tags">
+                                <span>MySQL</span> <span>MongoDB</span> <span>Redis</span> <span>Firestore</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Mensageria e Cloud</h4>
+                            <div class="tags">
+                                <span>Apache Kafka</span> <span>Apache Camel</span> <span>Azure Event Hub</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: PORTFÓLIO (Requisito Obrigatório) -->
+        <!-- Links em formato de card apontando para projetos reais e trabalhos no GitHub. -->
+        <section id="portfolio" class="section">
+            <h2 class="section-title">Meu Portfólio</h2>
+            <div class="projects-grid">
+                <!-- Projeto 1 -->
+                <a href="https://github.com/Cadu7/To-Do-API-s" target="https://github.com/Cadu7/To-Do-API-s"
+                    class="project-card">
+                    <div class="project-content">
+                        <h3>To-Do-API-s</h3>
+                        <p>App com backend para gerenciamento de listas de tarefas (to-do lists).</p>
+                        <span class="btn secondary"
+                            style="margin-top: 1rem; width: fit-content; padding: 0.5rem 1rem; font-size: 0.9rem;">Ver
+                            no GitHub</span>
+                    </div>
+                </a>
+                <!-- Projeto 2 -->
+                <a href="https://github.com/Cadu7/task-tracker" target="https://github.com/Cadu7/task-tracker"
+                    class="project-card">
+                    <div class="project-content">
+                        <h3>Task-Tracker</h3>
+                        <p>Projeto de estudos para aprendizado da linguagem Rust.</p>
+                        <span class="btn secondary"
+                            style="margin-top: 1rem; width: fit-content; padding: 0.5rem 1rem; font-size: 0.9rem;">Ver
+                            no GitHub</span>
+                    </div>
+                </a>
+                <!-- Projeto 3 -->
+                <a href="https://github.com/Cadu7/Projeto_Integracao"
+                    target="https://github.com/Cadu7/Projeto_Integracao" class="project-card">
+                    <div class="project-content">
+                        <h3>Projeto Integração</h3>
+                        <p>Projeto focado em demonstrar vários tipos de microsserviços de integração.</p>
+                        <span class="btn secondary"
+                            style="margin-top: 1rem; width: fit-content; padding: 0.5rem 1rem; font-size: 0.9rem;">Ver
+                            no GitHub</span>
+                    </div>
+                </a>
+                <!-- Projeto 4 -->
+                <a href="https://github.com/Cadu7/Projetos-Node" target="https://github.com/Cadu7/Projetos-Node"
+                    class="project-card">
+                    <div class="project-content">
+                        <h3>Projetos-Node</h3>
+                        <p>Projetos de estudos práticos focados no aprendizado de Node.js.</p>
+                        <span class="btn secondary"
+                            style="margin-top: 1rem; width: fit-content; padding: 0.5rem 1rem; font-size: 0.9rem;">Ver
+                            no GitHub</span>
+                    </div>
+                </a>
+                <!-- Projeto 5 -->
+                <a href="https://github.com/Cadu7/Aula_Lab_prog_02" target="https://github.com/Cadu7/Aula_Lab_prog_02"
+                    class="project-card">
+                    <div class="project-content">
+                        <h3>Aula Lab Prog</h3>
+                        <p>Projetos de estudo e códigos desenvolvidos nas aulas de laboratório de programação.</p>
+                        <span class="btn secondary"
+                            style="margin-top: 1rem; width: fit-content; padding: 0.5rem 1rem; font-size: 0.9rem;">Ver
+                            no GitHub</span>
+                    </div>
+                </a>
+                <!-- Projeto 6 -->
+                <a href="https://github.com/Cadu7/comunidata-ecommerce-mobile"
+                    target="https://github.com/Cadu7/comunidata-ecommerce-mobile" class="project-card">
+                    <div class="project-content">
+                        <h3>Comunidata Mobile</h3>
+                        <p>Projeto mobile desenvolvido durante o curso do Serratec.</p>
+                        <span class="btn secondary"
+                            style="margin-top: 1rem; width: fit-content; padding: 0.5rem 1rem; font-size: 0.9rem;">Ver
+                            no GitHub</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: CONTATO (Requisito Obrigatório) -->
+        <!-- Contém o formulário com validação em JavaScript e simulação de envio -->
+        <section id="contato" class="section">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Vamos conversar?</h3>
+                    <p>Sinta-se à vontade para me contatar por e-mail ou pelas redes sociais para projetos ou
+                        oportunidades de networking.</p>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/carlos-eduardo-mattos-carvalho/" target="_blank"
+                            class="social-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/Cadu7/" target="_blank" class="social-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato com Validação via JavaScript -->
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nome completo</label>
+                        <!-- Campo Nome (obrigatório) -->
+                        <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                        <span class="error-msg" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <!-- Campo E-mail (obrigatório e validado com regex no JS) -->
+                        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                        <span class="error-msg" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <!-- Campo Mensagem (obrigatório) -->
+                        <textarea id="message" name="message" rows="5" placeholder="Como posso ajudar?"
+                            required></textarea>
+                        <span class="error-msg" id="messageError"></span>
+                    </div>
+                    <!-- Simulação do envio: interceptado via JavaScript para mostrar modal -->
+                    <button type="submit" class="btn primary submit-btn">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <!-- Modal/Alerta de Sucesso (Requisito de Feedback) -->
+            <!-- Esta caixa é exibida dinamicamente pelo JavaScript caso os campos sejam validados com sucesso -->
+            <div id="successModal" class="modal">
+                <div class="modal-content">
+                    <div class="modal-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                            stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Mensagem enviada com sucesso!</h3>
+                    <p>Obrigado pelo contato. Retornarei em breve.</p>
+                    <button id="closeModalBtn" class="btn primary">Fechar</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Carlos Eduardo Mattos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
